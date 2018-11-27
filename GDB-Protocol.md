@@ -6,19 +6,27 @@ A stub is required to support the `g`, `G`, `m`, `M`, `c`, and `s` commands.
 
 All other commands are optional.
 
-- [X] `H` set thread id
 - [X] `NoAckMode`
+- [X] `H` set thread id (_deprecated_)
 - [ ] `p` read registers
 - [ ] `P` write register
 - [X] `g` read registers
+  - miss segment registers
+  - check other registers ? MSR ?
 - [X] `G` write registers
-    pas de support des autre registres (segment registers, msr)
+  - miss segment registers
+  - check other registers ? MSR ?
 - [X] `m` read memory
+  - partial read
 - [X] `M` write memory
+  - partial write
 - [X] attach
 - [X] detach
-- [X] `c` continue execution
+  - detect pid, throw error
+- [X] `c` continue execution (_deprecated_)
+  - continue @addr
 - [X] breakin
-- [X] `s` singlestep
+- [X] `s` singlestep (_deprecated_)
+  - continue @addr
 - [X] `zt` remove break/watchpoint
 - [X] `Zt` insert break/watchpoint
