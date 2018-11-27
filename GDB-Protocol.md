@@ -11,22 +11,22 @@ All other commands are optional.
 - [ ] `p` read registers
 - [ ] `P` write register
 - [X] `g` read registers
-  - miss segment registers
-  - check other registers ? MSR ?
+  - [ ] miss segment registers
+  - [ ] check other registers ? MSR ?
 - [X] `G` write registers
-  - miss segment registers
-  - check other registers ? MSR ?
+  - [ ] miss segment registers
+  - [ ] check other registers ? MSR ?
 - [X] `m` read memory
-  - partial read
+  - [ ] partial read
 - [X] `M` write memory
-  - partial write
+  - [ ] partial write
 - [X] attach
 - [X] detach
-  - detect pid, throw error
+  - [ ] detect pid, throw error
 - [X] `c` continue execution (_deprecated_)
-  - continue @addr
+  - [ ] continue @addr
 - [X] breakin
 - [X] `s` singlestep (_deprecated_)
-  - continue @addr
+  - [ ] continue @addr
 - [X] `zt` remove break/watchpoint
 - [X] `Zt` insert break/watchpoint
